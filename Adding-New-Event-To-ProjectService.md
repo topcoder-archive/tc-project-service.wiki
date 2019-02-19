@@ -1,0 +1,1 @@
+As part of any challenge/bugbash if we are introducing any new event we have to take care whether the new event contribute towards project's last update status or not, if yes, then the project update kafka handler needs to be invoked in case of such new event.
