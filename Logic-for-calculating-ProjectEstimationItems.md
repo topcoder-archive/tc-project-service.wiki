@@ -101,4 +101,4 @@ Every time when we **add**, **update** or **delete** ProjectSettings which are r
 ## Notes
 As results of the logic above.
 - Estimation items for one project would be always created either using `BuildingBlocks` or `ProjectSettings`, but not together.
-- `ProjectSettings` have higher priority than `BuildingBlocks`. So if there is at least one `ProjectSetting` for price estimation for a project, than all existent estimation items based on `BuildingBlocks` would be removed, and new one based on `ProjectSettings` would be created.
+- `ProjectSettings` have higher priority than `BuildingBlocks`. So if there is at least one `ProjectSetting` for price estimation for a project (which means this logic works only for existing projects because we can not have setting for a non existing project), than all existent estimation items based on `BuildingBlocks` would be removed, and new one based on `ProjectSettings` would be created.
